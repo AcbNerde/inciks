@@ -20,7 +20,7 @@ class Animex : MainAPI() {
 
 
     override val mainPage = mainPageOf(
-        "" to "Yeni Bölümler",
+        "${mainUrl}/kesfet/" to "Kesfet",
         "${mainUrl}/animeler/" to "Animeler",
         "${mainUrl}/film/" to "Filmler"
     )
