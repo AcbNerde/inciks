@@ -11,7 +11,7 @@ import com.lagradost.cloudstream3.extractors.SibNet
 import com.lagradost.cloudstream3.extractors.YourUpload
 
 class Animex : MainAPI() {
-    override var mainUrl = "https://anmx.pw/"
+    override var mainUrl = "https://animeciturk.com/"
     override var name = "Animex"
     override val hasMainPage = true
     override var lang = "tr"
