@@ -1,0 +1,1233 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AnimeAV.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "AnimeAV",
+        "internalName": "AnimeAV",
+        "authors": [
+            "kraptor",
+            "ByAyzen"
+        ],
+        "description": "Disfruta de los \u00faltimos episodios y animes agregados en HD y Sub Espa\u00f1ol. Miles de series, pel\u00edculas y OVAs disponibles para ver online totalmente gratis.",
+        "fileSize": 27752,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "mx",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=animeav1.com",
+        "apiVersion": 1,
+        "fileHash": "sha256-5f7bfbf2293d708c026fc2c1c137f8dc636e2d654d4e8ffdbe8d7cc295f234c6"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AnimeciX.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AnimeciX",
+        "internalName": "AnimeciX",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "AnimeciX, animeleri ke\u015ffedebilece\u011finiz ve animeler hakk\u0131nda her \u015feyi \u00f6\u011frenebilece\u011finiz bir payla\u015f\u0131m platformudur.",
+        "fileSize": 25916,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://anm.cx/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-2ecee119c12aa76c874c31b29b59aade9d4d20d142a9104c04424e9d88220d9b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AnimeWorld.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "AnimeWorld",
+        "internalName": "AnimeWorld",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Scopri il nostro Archivio di Anime in Streaming Sub ITA e ITA. Guarda in Streaming o effettua il Download di migliaia di serie animate sempre aggiornate e in alta qualit\u00e0, disponibili su PC, console, tablet, smartphone ed altri dispositivi.",
+        "fileSize": 14804,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "it",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeworld.ac&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-a080004237b1680412524550a751d27421252026dbdcc8553d866c26b5373dd0"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Animex.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Animex",
+        "internalName": "Animex",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Anime izle, Anime t\u00fcrkce altyaz\u0131l\u0131 , birbirinden farkl\u0131 ve g\u00fczel en g\u00fcncel animeleri keyifle seyredebilece\u011finiz Animex.com.tr anime severlerin en pop\u00fcler t\u00fcrk\u00e7e anime izleme sitesidir.",
+        "fileSize": 21880,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://animex.tr/wp-content/uploads/2024/06/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-1e511eb6a83ed1f303e923affdf4b7b7b6ff1f885c240e71aaf78269bb7f8b97"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AnimeYTX.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "AnimeYTX",
+        "internalName": "AnimeYTX",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "\u00danete a la familia de AnimeYT.es y disfruta del anime online gratis. Disfruta con tus amigos del contenido m\u00e1s popular de la animaci\u00f3n japonesa.",
+        "fileSize": 44138,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "mx",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeyt.cc&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-fb045c98eeb0eec1380317ca9d3bbdd6226a21dddaa123634edf7f11156ec959"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AsyaAnimeleri.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AsyaAnimeleri",
+        "internalName": "AsyaAnimeleri",
+        "authors": [
+            "patr0n"
+        ],
+        "description": "Asya Animeleri - Anime izle, Donghua izle, T\u00fcrk\u00e7e Altyaz\u0131l\u0131 Anime izle.",
+        "fileSize": 13707,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-58983a8dfd13fad798c51bfc8b1ab8a02e6e12471c3cfa18f509ea72a3b3bf27"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AsyaMinik.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "AsyaMinik",
+        "internalName": "AsyaMinik",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Asyaminik - En G\u00fcncel Asya Dizileri Burada!",
+        "fileSize": 15578,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "AsianDrama"
+        ],
+        "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asyaminik.com/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-4037a88d0841ce6b26388c7f00620c9bf58017f56695e6e7d8652d607720bf4c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/AsyaWatch.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "AsyaWatch",
+        "internalName": "AsyaWatch",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Asyawatch",
+        "fileSize": 31529,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-49ffef07d7baf064d1942805b304c26dafbde94aef1057e45d91ec9de74f5cbe"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/BelgeselX.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "BelgeselX",
+        "internalName": "BelgeselX",
+        "authors": [
+            "keyiflerolsun",
+            "JustRelaxable"
+        ],
+        "description": "En yeni belgeseller, t\u00fcrk\u00e7e altyaz\u0131l\u0131 yada dublaj olarak 1080p kalitesinde HD belgesel izle.",
+        "fileSize": 31117,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Documentary"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-166a2e0e0bdc1cf3dbf10fff7341005da36b7fb82809e8fc91ae88f4ebf6428f"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/BirAsyaDizi.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "BirAsyaDizi",
+        "internalName": "BirAsyaDizi",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Asya'n\u0131n En \u00dcnl\u00fc Dizilerini en y\u00fcksek \u00e7\u00f6z\u00fcn\u00fcrl\u00fckte HD ve kesintisiz izleyin, kaliteli Asya film ve dizilerinin keyfini s\u00fcr\u00fcn.",
+        "fileSize": 13973,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "AsianDrama"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.birasyadizi.com/&size=16",
+        "apiVersion": 1,
+        "fileHash": "sha256-550d404b62ce07c3ca76966714091cfa0099c23b5ad279f2e38395fdb25c65ec"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/CizgiMax.cs3",
+        "status": 1,
+        "version": 16,
+        "name": "CizgiMax",
+        "internalName": "CizgiMax",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "\u00c7izgiMax ile \u00c7izgi Film izlemek art\u0131k daha kolay, donmadan full hd ve reklams\u0131z bir sitedir, i\u00e7erisinde 700 den fazla \u00e7izgi film olan, Bu site bu i\u015fi profesyonelce yap\u0131yor.",
+        "fileSize": 35229,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Cartoon",
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-2f55944fe04ebde63b089dc9ac1290b1ef132ff0649cba3258886e5dc0d77db1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DDizi.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DDizi",
+        "internalName": "DDizi",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "DDizi.im i\u00e7in Cloudstream eklentisi.",
+        "fileSize": 20085,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.ddizi.im/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-0f8c48ecc49e0b2f47a45377861e51be3232a1c976c1a2eb7f638b69e39df5fa"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziBox.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DiziBox",
+        "internalName": "DiziBox",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Yabanc\u0131 Dizi izle, T\u00fcm yabanc\u0131 dizilerin yeni ve eski sezonlar\u0131n\u0131 full hd izleyebilece\u011finiz elit site..",
+        "fileSize": 25355,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.de&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-7aead2d4194d8bc0da1129f457f1309482ee90ce252cc7758640a8686e52230c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziGom.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "DiziGom",
+        "internalName": "DiziGom",
+        "authors": [
+            "nikyokki"
+        ],
+        "description": "T\u00fcrk\u00e7e altyaz\u0131l\u0131 yabanc\u0131 dizi izle, T\u00fcm yabanc\u0131, kore, netflix dizilerin yeni ve eski sezonlar\u0131n\u0131 orijinal dilinde dizigom1 alt yaz\u0131l\u0131 film izleyebilir, sadece t\u00fcrk\u00e7e altyaz\u0131l\u0131 en iyi yabanc\u0131 diziler ve filmler hakk\u0131nda yorum yapabilirsiniz.",
+        "fileSize": 15361,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-765d5cc4d6478b0cbde5e3236da50c6182b358b7c8499bd2ccb3328b6e73abc3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziKorea.cs3",
+        "status": 1,
+        "version": 41,
+        "name": "DiziKorea",
+        "internalName": "DiziKorea",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "En G\u00fcncel Kore Dizileri izleme Sitesi",
+        "fileSize": 23466,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "AsianDrama"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizikorea.vip&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-2a3202e034e95d304b2accc270fc1c9b1783bd99b1bb137ec1ce304d3eff71f3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziLife.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "DiziLife",
+        "internalName": "DiziLife",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Dizi.life T\u00fcrk\u00e7e dizi/film izleme platformu \u2014 yabanc\u0131 diziler, yeni filmler, son b\u00f6l\u00fcmler.",
+        "fileSize": 17051,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizi73.life&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-8a50dfab8e6b5ebcec8f8fc53d0466ba4498f7121ea0c3640a0125a4416e6579"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Dizilla.cs3",
+        "status": 1,
+        "version": 25,
+        "name": "Dizilla",
+        "internalName": "Dizilla",
+        "authors": [
+            "keyiflerolsun",
+            "nikyokki"
+        ],
+        "description": "Dizilla t\u00fcm yabanc\u0131 dizileri \u00fccretsiz olarak T\u00fcrk\u00e7e Dublaj ve altyaz\u0131l\u0131 se\u00e7enekleri ile 1080P kalite izleyebilece\u011finiz yeni nesil yabanc\u0131 dizi izleme siteniz.",
+        "fileSize": 36581,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-2ed6b1842368a80c0ae41eba24a81acd37eeb989f0ffcc58dd2478c8da1c082a"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziMag.cs3",
+        "status": 1,
+        "version": 18,
+        "name": "DiziMag",
+        "internalName": "DiziMag",
+        "authors": [
+            "nikyokki"
+        ],
+        "description": "En son \u00e7\u0131kan yabanc\u0131 dizi ve filmleri DiziMag fark\u0131yla full hd 1080p kalitede izle. Dizimag Geni\u015f ve g\u00fcncel ar\u015fiviyle dizi ve filmlerin tad\u0131n\u0131 \u00e7\u0131kart\u0131n.",
+        "fileSize": 46403,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizimag.net&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-b8391630f500f7f43964c60fcd1029e245114dd2904de621dc6ea817ac49872a"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziMom.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "DiziMom",
+        "internalName": "DiziMom",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Binlerce yerli yabanc\u0131 dizi ar\u015fivi, t\u00fcm sezonlar, kesintisiz b\u00f6l\u00fcmler. Sadece dizi izle, Dizimom heryerde seninle!",
+        "fileSize": 26603,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.dizimom.surf&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-32461d908d0ce4341245ec25c5e67f01459e70d97d371bf897e5f4d84ef45c71"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziPal.cs3",
+        "status": 1,
+        "version": 39,
+        "name": "DiziPal",
+        "internalName": "DiziPal",
+        "authors": [
+            "keyiflerolsun",
+            "muratcesmecioglu"
+        ],
+        "description": "DiziPal - G\u00fcncel domain (dizipal1541.com) - en yeni dizileri g\u00fcvenli ve h\u0131zl\u0131 \u015fekilde sunar.",
+        "fileSize": 24894,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1541.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-16bcb05413d6979a58dd426ab0e28473d927de3284af1517bfab0f3515507a20"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziPalOrijinal.cs3",
+        "status": 1,
+        "version": 18,
+        "name": "DiziPalOrijinal",
+        "internalName": "DiziPalOrijinal",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "DiziPal Orijinal.",
+        "fileSize": 48264,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal932.com&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-65226177fc13b1f93e555dd503c43185731ef5f3e30e8a0f1955b6a511e78ace"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziYo.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DiziYo",
+        "internalName": "DiziYo",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Yeni film, dizi, anime ve b\u00f6l\u00fcmleri ke\u015ffet; g\u00fcncel trendleri, s\u0131ralamalar\u0131 ve yay\u0131n takvimini incele.",
+        "fileSize": 28468,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.diziyo.so&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-e1221e15959759a54bc9f547bbdff67a8f6ffdc9ebc0cc495ff4ca98ba820774"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DiziYou.cs3",
+        "status": 1,
+        "version": 25,
+        "name": "DiziYou",
+        "internalName": "DiziYou",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Diziyou en kaliteli T\u00fcrk\u00e7e dublaj ve altyaz\u0131l\u0131 yabanc\u0131 dizi izleme sitesidir. G\u00fcncel ve efsanevi dizileri 1080p Full HD kalitede izlemek i\u00e7in hemen t\u0131kla!",
+        "fileSize": 17216,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-ecf7f46d72178984eff132423f44f1105a8b7df46d4e00a81792b61b0aabc212"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DMax.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DMax",
+        "internalName": "DMax",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "DMAX dizi ve programlar\u0131n\u0131 takip etmek i\u00e7in ziyaret edin. DMAX dizi ve programlar\u0131n\u0131 tek par\u00e7a ve hd kalitesiyle izleyin..",
+        "fileSize": 14425,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.dmax.com.tr/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-5a7f08516fa61dd9d8212283b21391fb9dfaa81366d0d05ecc3aff69a37d2344"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/DocumentaryArea.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "DocumentaryArea",
+        "internalName": "DocumentaryArea",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Watch the best online documentary films.Stunning collection of awesome, eyeopening, interesting, just released, full documentaries.",
+        "fileSize": 15645,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Documentary"
+        ],
+        "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-05a4a0ed7c2ad64040c5e3b9afa98f170515039d6079d21f2a1774dd0128b9e0"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/FilmEkseni.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "FilmEkseni",
+        "internalName": "FilmEkseni",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Film Ekseni Vizyonda ki, en g\u00fcncel ve en yeni filmleri full hd kalitesinde t\u00fcrk\u00e7e dublaj ve altyaz\u0131 se\u00e7enekleriyle 1080p olarak izleyebilece\u011finiz adresiniz.",
+        "fileSize": 39333,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-2aa6f3b602549ab171541090e2a681dd7dcec87e33b04c87350ca026ae4f6c99"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/FilmMakinesi.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "FilmMakinesi",
+        "internalName": "FilmMakinesi",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Film Makinesi ile en yeni ve g\u00fcncel filmleri Full HD kalite fark\u0131 ile izleyebilirsiniz. Film izle denildi\u011finde akla gelen en kaliteli film sitesi.",
+        "fileSize": 37213,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmmakinesi.to&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-e8d42b064748394308f4b6b5f7950a34ee89ca42b0d75aa0d26493cb2a6bdeac"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Filmzal.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Filmzal",
+        "internalName": "Filmzal",
+        "authors": [
+            "NeO"
+        ],
+        "description": "Filmzal - Film ve dizi izleme.",
+        "fileSize": 22017,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmzal.me&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-db7096a52a5fa9e9f8ae6d84c9989acc77af49dd7c335accc3675790b298437c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Flixlatam.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Flixlatam",
+        "internalName": "Flixlatam",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Mira tus Series, Pel\u00edculas y Animes en Latino Online!",
+        "fileSize": 41694,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "mx",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://flixlatam.com&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-7ba341ca3b85e8a47b209e1a473def5dd42fe1ac400d1d7d336949c762581d71"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Footballia.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "Footballia",
+        "internalName": "Footballia",
+        "authors": [
+            "kraptor",
+            "ByAyzen"
+        ],
+        "description": "1950\u2019lerden g\u00fcn\u00fcm\u00fcze\u2026 40.000\u2019den fazla ma\u00e7 ve 100.000\u2019den fazla oyuncu.",
+        "fileSize": 43390,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://footballia.net/tr&size=48",
+        "apiVersion": 1,
+        "fileHash": "sha256-969c148e334ea7dab8c9b48727afcf96cde665b3381eaf5b1863d240004b9adc"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/FullHDFilmizlesene.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "FullHDFilmizlesene",
+        "internalName": "FullHDFilmizlesene",
+        "authors": [
+            "CloudStream User"
+        ],
+        "description": "FullHDFilmizlesene Turkce Film Saglayicisi",
+        "fileSize": 21863,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.fullhdfilmizlesene.now/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-2169bc822f4c40c514b19684c6528d89b5e4c098c7a94ef9e925ff2dbbfd6343"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Hdfilmcehennemi.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Hdfilmcehennemi",
+        "internalName": "Hdfilmcehennemi",
+        "authors": [
+            "CloudStream User"
+        ],
+        "description": "HDFilmCehennemi Turkce Film ve Dizi Saglayicisi",
+        "fileSize": 29876,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.hdfilmcehennemi.nl/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-7dc045cde01a10c6c5087dcb6b57dac38bb7ade88821d86e2d4f4718f7d5849c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Henaojara.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "Henaojara",
+        "internalName": "Henaojara",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Ver anime online, subtitulado y/o doblado al espa\u00f1ol latino HD y completamente gratis. Aqu\u00ed podr\u00e1s ver y descargar todas tus series preferidas sin anuncios.",
+        "fileSize": 15183,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "mx",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww1.henaojara.net/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-aae0a2bd3d663d6da54566bf9aa4d2b9dcf3fec795cbea06ef8bdc7ae8b28968"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/JetFilmizle.cs3",
+        "status": 1,
+        "version": 32,
+        "name": "JetFilmizle",
+        "internalName": "JetFilmizle",
+        "authors": [
+            "keyiflerolsun",
+            "nikyokki"
+        ],
+        "description": "Binlerce Film \u0130zleme Se\u00e7ene\u011fiyle En \u0130yi Film \u0130zleme Sitesi",
+        "fileSize": 18676,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.de&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-881767bd782aef104b9fa49b18b695c80958ccb822ddd9c1a4a07a9484f9fe24"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Krmzy.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Krmzy",
+        "internalName": "Krmzy",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "\u0642\u0631\u0645\u0632\u064a \u2013 \u0627\u0644\u0645\u0646\u0635\u0629 \u0631\u0642\u0645 #1 \u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u0627\u0644\u0645\u0633\u0644\u0633\u0644\u0627\u062a \u0627\u0644\u062a\u0631\u0643\u064a\u0629 \u0645\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0649 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648\u0628\u062c\u0648\u062f\u0629 \u0639\u0627\u0644\u064a\u0629\u060c \u0645\u0639 \u062a\u062d\u062f\u064a\u062b\u0627\u062a \u064a\u0648\u0645\u064a\u0629 \u0644\u0644\u062d\u0644\u0642\u0627\u062a \u0641\u0648\u0631 \u0635\u062f\u0648\u0631\u0647\u0627. \u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0648\u0628\u062f\u0648\u0646 \u0625\u0634\u062a\u0631\u0627\u0643.",
+        "fileSize": 19099,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "ar",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=krmzy.org",
+        "apiVersion": 1,
+        "fileHash": "sha256-b146cdb381f270b151f831c669ae7432098905b77955716deb745b5026bcebc7"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/KultFilmler.cs3",
+        "status": 1,
+        "version": 16,
+        "name": "KultFilmler",
+        "internalName": "KultFilmler",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "K\u00fclt Filmler \u00f6zenle en iyi filmleri derler ve iyi bir altyaz\u0131l\u0131 film izleme deneyimi sunmay\u0131 ama\u00e7lar",
+        "fileSize": 27344,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-076b000c061494e2d0ab4245173d3e37a6c68358f7cd81a686c4607f7e0911fa"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Latanime.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Latanime",
+        "internalName": "Latanime",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "odos los anime con Doblaje Latino/Castellano solo aqu\u00ed en Latanime. Animes de estreno, subtitulado al espa\u00f1ol y con Audio Latino o Castellano, Online, HD y gratis. Para descargar por MEGA, Mediafire o Drive sin limites.",
+        "fileSize": 17440,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "mx",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://latanime.org/&size=16",
+        "apiVersion": 1,
+        "fileHash": "sha256-71ab516a8c56a23c060780ae27f80ddb4ded4ef7c2594116365923db0487abaa"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Movix.cs3",
+        "status": 1,
+        "version": 29,
+        "name": "Movix",
+        "internalName": "Movix",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Explorez les films, s\u00e9ries, collections, alertes et recommandations Movix.",
+        "fileSize": 150483,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "fr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://movix.fun/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-40f60f355ea31ffbc9f015f0bbb80e71babbfe45da229bf7301b5dc673492154"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/OnShort.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "OnShort",
+        "internalName": "OnShort",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Discover dubbed and subtitled short dramas from multiple platforms and open every available episode on ONShort.",
+        "fileSize": 21448,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=https://onshort.net",
+        "apiVersion": 1,
+        "fileHash": "sha256-7726189155f9cadfd1af57ae30b887f9cc2933d316b8aef6f2f2b69e1fd1624c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/RareFilmm.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "RareFilmm",
+        "internalName": "RareFilmm",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "The Cave of Forgotten Films",
+        "fileSize": 16519,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-39ad12d9af616b9629c4e05f56559e9936b51804de2c6399939b9f2b59058c58"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/SelcukFlix.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "SelcukFlix",
+        "internalName": "SelcukFlix",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Selcukflix'te her t\u00fcrden en yeni ve en pop\u00fcler dizi ve filmleri izlemenin keyfini \u00e7\u0131kar\u0131n. Aksiyondan romanti\u011fe, bilim kurgudan dramaya, geni\u015f k\u00fct\u00fcphanemizde herkes i\u00e7in bir \u015fey var",
+        "fileSize": 31513,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-1fc592ec5072530e5f1795bbbc6fdde33e79f705bf118973e3476fe9b4445c29"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/SetFilmIzle.cs3",
+        "status": 1,
+        "version": 30,
+        "name": "SetFilmIzle",
+        "internalName": "SetFilmIzle",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "Setfilmizle sitemizde, donma ya\u015famadan T\u00fcrk\u00e7e dublaj ve altyaz\u0131l\u0131 filmleri ile dizileri muhte\u015fem 1080p full HD kalitesinde izleyebilirsiniz.",
+        "fileSize": 27944,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.uk&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-6cef54f6e892048f9c54c0f4a8558c6999ae301377be1f7912d7472298ff3213"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/SezonlukDizi.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "SezonlukDizi",
+        "internalName": "SezonlukDizi",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "G\u00fcncel ve eski dizileri en iyi g\u00f6r\u00fcnt\u00fc kalitesiyle bulabilece\u011finiz yabanc\u0131 dizi izleme siteniz.",
+        "fileSize": 21653,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi6.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-172f9b0243b2d9e8320712a5ed06b0563616aac1eb56fc396d20efc6b3f6dfe9"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Sinefy.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "Sinefy",
+        "internalName": "Sinefy",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Yabanc\u0131 film izle olarak vizyondaki en yeni yabanc\u0131 filmleri t\u00fcrk\u00e7e dublaj ve altyaz\u0131l\u0131 olarak en h\u0131zl\u0131 \u015fekilde full hd olarak sizlere sunuyoruz.",
+        "fileSize": 21425,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-780495999edc574a83b28901c90b30b3ddf0788cc3235284805f4498075f4a7d"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/SinemaCX.cs3",
+        "status": 1,
+        "version": 24,
+        "name": "SinemaCX",
+        "internalName": "SinemaCX",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "G\u00fcncel ve en iyi yabanc\u0131 filmleri y\u00fcksek g\u00f6r\u00fcnt\u00fc kalitesinde, T\u00fcrk\u00e7e dublaj ve altyaz\u0131 se\u00e7enekleriyle filmleri full izleyin.",
+        "fileSize": 16276,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.sinema.cx&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-58e80a7f9729777e08dc0c5d5eb3bdba3c3e61798c6eef07083ed996fe625c2c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/SineWix.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "SineWix",
+        "internalName": "SineWix",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "SineWix | Film - Dizi - Anime \u0130zleme Uygulamas\u0131",
+        "fileSize": 29559,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.sinewix.com/&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-6fb42d69b4030880b961a7dcce1b060c500ab78045dfe87a1f3e12ca506bdc25"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Sinezy.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "Sinezy",
+        "internalName": "Sinezy",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Yerli ve yabanc\u0131 film izle! T\u00fcrk\u00e7e Dublaj ve Alt Yaz\u0131l\u0131 Se\u00e7enekleriyle full hd film izlemek i\u00e7in En \u00e7ok tercih edilen adres!",
+        "fileSize": 22508,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinezy.org/&size=48",
+        "apiVersion": 1,
+        "fileHash": "sha256-652061649a44d2bc2f851f1092490ceb24eda82c4423f49541ac6334159b2a1b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Sokuja.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "Sokuja",
+        "internalName": "Sokuja",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "SOKUJA menyediakan koleksi anime subtitle Indonesia terlengkap. Nonton streaming dan download anime sub Indo HD gratis, update episode baru setiap hari.",
+        "fileSize": 20310,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "id",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://x6.sokuja.uk&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-fa1f27c10183c4d1986633b3be1a0dc80722941c05a32828b65d8447a263f6d1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Streamed.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "Streamed",
+        "internalName": "Streamed",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "Streamed ile Canl\u0131 Spor Yay\u0131nlar\u0131n\u0131 \u0130zleyebilirsiniz.",
+        "fileSize": 33098,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-8c4b286dd43e077d8d820779c0dd100d32e768e1637c3ee5e13d860f9a84dcab"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Supercartoons.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Supercartoons",
+        "internalName": "Supercartoons",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Watch Cartoons Online. Here you can Watch old Classical Cartoons like Bugs Bunny, Mickey Mouse, Pink Panther, Tom and Jerry and Many Many More!",
+        "fileSize": 11463,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Cartoon"
+        ],
+        "iconUrl": "https://i.imgur.com/LBfX2k3.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-8761819a67c6139be1877f14217181fbc87551f912e3e3efd0fa0ed84b84e057"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TLC.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "TLC",
+        "internalName": "TLC",
+        "authors": [
+            "nikyokki"
+        ],
+        "description": "TLC TV dizi ve programlar\u0131n\u0131 takip etmek i\u00e7in ziyaret edin. TLC TV dizi ve programlar\u0131n\u0131 tek par\u00e7a ve hd kalitesiyle izleyin.",
+        "fileSize": 14433,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.tlctv.com.tr/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-76208b09c8615a80ab3b6995c6ba6006b2179ee17f8b66dba79e8c8c16ceb4c7"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TRanimaci.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "TRanimaci",
+        "internalName": "TRanimaci",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "TRanimeci - T\u00fcrkiye'nin Online Anime izleme sitesi.",
+        "fileSize": 16050,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-ffe1ef70511a73bee2e65264c06fa1cafc6ccd8a95a5716e702b6cf1e0d7fd67"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TRasyalog.cs3",
+        "status": 1,
+        "version": 65,
+        "name": "TRasyalog",
+        "internalName": "TRasyalog",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "TRasyalog izleme sitesi.",
+        "fileSize": 15659,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyalog.co&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-fb441dcb84326377eb05c3f74c5ae5d4b8380805cb3fdde9addcc8bba7ce12e4"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TurkAnime.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "TurkAnime",
+        "internalName": "TurkAnime",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "T\u00fcrk Anime TV - T\u00fcrkiye'nin Online Anime izleme sitesi.",
+        "fileSize": 31091,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.turkanime.co&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-bc588ea0ea2d19e74b1010075ed892ca2959c24ab985880e639d17112551242a"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TvDiziler.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "TvDiziler",
+        "internalName": "TvDiziler",
+        "authors": [
+            "NeO"
+        ],
+        "description": "TvDiziler - Yerli diziler, T\u00fcrk\u00e7e dublaj/altyaz\u0131l\u0131 b\u00f6l\u00fcmler.",
+        "fileSize": 27065,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-c4a5dfcb24263b96871d9d1abf384f8d0549eb1ff5b5a65bf46d94ff954f3475"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/TVGarden.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "TVGarden",
+        "internalName": "TVGarden",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "With TVGarden, you can watch the local and legal channels you are looking for from both domestic and international sources.",
+        "fileSize": 14965,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://favicons.teamtailor-cdn.com/icon?size=80..120..200&url=tv.garden",
+        "apiVersion": 1,
+        "fileHash": "sha256-fa1be17e37a8eb43e2153c8c9638fd18521ce2194dd2355839ab18925a5e8571"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Watch2Movies.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "Watch2Movies",
+        "internalName": "Watch2Movies",
+        "authors": [
+            "keyiflerolsun"
+        ],
+        "description": "Movies2Watch is a Free Movies streaming site with zero ads. We let you watch movies online without having to register or paying, with over 10000 movies and TV-Series.",
+        "fileSize": 24811,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-016beffd127360313dfc0a2855ad6d37df6cfb8e71acf217c5d7b360033bec92"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Wcoflix.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "Wcoflix",
+        "internalName": "Wcoflix",
+        "authors": [
+            "ByAyzen",
+            "kraptor"
+        ],
+        "description": "We have wide range of cartoons and anime that you can watch in HD and High quality for free.",
+        "fileSize": 22429,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "Cartoon"
+        ],
+        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wcoflix.tv/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-f9979c012f7be98b29e1c5bc259619d6a8e69fb9dbf88176de19086807934e53"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/Webteizle.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Webteizle",
+        "internalName": "Webteizle",
+        "authors": [
+            "UmayTrade"
+        ],
+        "description": "Her t\u00fcrl\u00fc filmi ister dublaj ister altyaz\u0131l\u0131, en kaliteli bir \u015fekilde izleyebilece\u011finiz ar\u015fivi en geni\u015f ger\u00e7ek film izleme siteniz.",
+        "fileSize": 28807,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "tr",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://webteizle3.xyz&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-6c2346fdbc20721bde129cc0d4a7f6bb0071d94eafe9cf24671026a3ec2f0092"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AcbNerde/inciks/builds/YoTurkish.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "YoTurkish",
+        "internalName": "YoTurkish",
+        "authors": [
+            "kraptor"
+        ],
+        "description": "YoTurkish - is the most favorite website for watching turkish series with english subtitles for free online, only at yoturkish.to",
+        "fileSize": 20091,
+        "repositoryUrl": "https://github.com/AcbNerde/inciks",
+        "language": "en",
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to",
+        "apiVersion": 1,
+        "fileHash": "sha256-b9b3bcf59a3025434d512c34c63e1c1e468b5263d2f156c9a5ec52b742f7314d"
+    }
+]
