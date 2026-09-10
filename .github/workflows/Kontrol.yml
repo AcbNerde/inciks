@@ -22,6 +22,15 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Depo İçeriğini Listele (DEBUG)
+        run: |
+          echo "=== Çalışma dizini ==="
+          pwd
+          echo "=== Kök dizin içeriği ==="
+          ls -la
+          echo "=== KONTROL.py araması ==="
+          find . -maxdepth 4 -iname "*kontrol*" -not -path "./.git/*" || true
+
       - name: Python 3.11.8 Yükle
         uses: actions/setup-python@v5
         with:
@@ -36,7 +45,15 @@ jobs:
           pip install -U setuptools wheel cloudscraper pycryptodome
 
       - name: Betiği Çalıştır
-        run: python KONTROL.py
+        run: |
+          # Dosya adını otomatik bul (büyük/küçük harf farkı için)
+          BETIK=$(find . -maxdepth 4 -iname "kontrol.py" -not -path "./.git/*" | head -n 1)
+          if [ -z "$BETIK" ]; then
+            echo "❌ HATA: kontrol.py bulunamadı! Repo içeriğini kontrol et."
+            exit 1
+          fi
+          echo "✅ Bulundu: $BETIK"
+          python "$BETIK"
 
       - name: Değişiklik Kontrolü
         id: degisiklik_kontrol
