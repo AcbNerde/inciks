@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Android SDK Kur
+        uses: android-actions/setup-android@v4
+
       - name: Python Sürümünü Göster
         run: python -c "import sys; print(sys.version)"
 
